@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a Data Science postgraduate with around 2 years of professional experience in Data Analytics, MIS Reporting, and Business Intelligence. I have hands-on experience with Python, SQL, Salesforce, Power BI, Advanced Excel, and reporting automation. Currently, I am exploring Data Science, AI/ML, data engineering, and GenAI technologies while contributing to AI-driven product development at Namma Web. I am passionate about continuous learning, solving real-world problems through data, and building impactful technology solutions.
+I am a postgraduate in Data Science with 1 year and 3 months of professional experience in Data Analytics. I have hands-on experience in SQL, Python, Power BI, Advanced Excel, Salesforce, and MIS reporting. I am currently expanding my expertise in Artificial Intelligence, Machine Learning, Data Engineering, and Generative AI. I am passionate about technology, continuous learning, and building innovative, data-driven solutions.
 
 
 ## 🌐 Socials:
